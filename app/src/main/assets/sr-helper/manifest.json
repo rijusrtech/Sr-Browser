@@ -1,0 +1,12 @@
+{
+  "manifest_version": 2,
+  "name": "SR Helper",
+  "version": "1.0",
+  "description": "Runs the userscripts and styles that the user approved in SR Browser.",
+  "browser_specific_settings": { "gecko": { "id": "helper@srbrowser.app" } },
+  "permissions": ["<all_urls>", "nativeMessaging", "geckoViewAddons"],
+  "background": { "scripts": ["background.js"] },
+  "content_scripts": [
+    { "matches": ["http://*/*", "https://*/*"], "js": ["content.js"], "run_at": "document_start" }
+  ]
+}
