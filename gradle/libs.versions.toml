@@ -1,5 +1,5 @@
 [versions]
-agp = "9.6.0"
+agp = "9.5.3"
 geckoview = "162.0.20261218144139"
 junit = "4.13.2"
 testRunner = "1.6.2"
